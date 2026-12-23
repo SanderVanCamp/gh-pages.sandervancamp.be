@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/style.css" media="all" />
+<link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/theme.css" media="all" />
+<link rel="stylesheet" href="/modules/contrib/gutenberg/css/blocks-view.css" media="all" />
+<style id="gutenberg-presets">body {
+  --wp--preset--color--alabaster: #FFFFFF;
+  --wp--preset--color--card: #FFFFFF;
+  --wp--preset--color--porcelain: #F7F7F6;
+  --wp--preset--color--stone: #EFEFEE;
+  --wp--preset--color--hairline: #E6E6E4;
+  --wp--preset--color--clay: #CFCFCC;
+  --wp--preset--color--charcoal: #26282C;
+  --wp--preset--color--contrast: #26282C;
+  --wp--preset--color--slate: #585C65;
+  --wp--preset--color--ash: #8A8E98;
+  --wp--preset--color--sage: #EDF4EE;
+  --wp--preset--color--sage-border: #C5DEC9;
+  --wp--preset--color--sage-ink: #2B5939;
+  --wp--preset--color--sky: #EAF2F8;
+  --wp--preset--color--sky-border: #C2D9EB;
+  --wp--preset--color--sky-ink: #264E6E;
+  --wp--preset--color--lavender: #EFEBF7;
+  --wp--preset--color--lavender-border: #D4CBEB;
+  --wp--preset--color--lavender-ink: #473A6B;
+  --wp--preset--color--peach: #F9EFE7;
+  --wp--preset--color--peach-border: #E8D1BC;
+  --wp--preset--color--peach-ink: #7A4B24;
+  --wp--preset--color--rose: #F8ECEE;
+  --wp--preset--color--rose-border: #E6C4C8;
+  --wp--preset--color--rose-ink: #732C35;
+  --wp--preset--color--sage-cta: #EDF4EE;
+  --wp--preset--color--lavender-cta: #EFEBF7;
+  --wp--preset--color--sky-cta: #EAF2F8;
+  --wp--preset--font-size--small: 0.8125rem;
+  --wp--preset--font-size--medium: 1rem;
+  --wp--preset--font-size--large: 1.125rem;
+  --wp--preset--font-size--x-large: 1.5rem;
+  --wp--preset--font-size--xx-large: 2rem;
+  --wp--preset--font-size--huge: clamp(1.875rem, 4vw, 2.625rem);
+  --wp--preset--font-family--sans: 'DM Sans', sans-serif;
+  --wp--preset--font-family--display: 'Outfit', sans-serif;
+  --wp--preset--font-family--mono: 'JetBrains Mono', monospace;
+  --wp--preset--spacing--20: 0.5rem;
+  --wp--preset--spacing--30: 0.75rem;
+  --wp--preset--spacing--40: 1rem;
+  --wp--preset--spacing--50: 1.5rem;
+  --wp--preset--spacing--60: 2rem;
+  --wp--preset--spacing--70: 3rem;
+  --wp--preset--spacing--80: 5rem;
+}
+.has-alabaster-color {
+  color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-background-color {
+  background-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-border-color {
+  border-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-card-color {
+  color: var(--wp--preset--color--card) !important;
+}
+.has-card-background-color {
+  background-color: var(--wp--preset--color--card) !important;
+}
+.has-card-border-color {
+  border-color: var(--wp--preset--color--card) !important;
+}
+.has-porcelain-color {
+  color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-background-color {
+  background-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-border-color {
+  border-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-stone-color {
+  color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-background-color {
+  background-color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-border-color {
+  border-color: var(--wp--preset--color--stone) !important;
+}
+.has-hairline-color {
+  color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-background-color {
+  background-color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-border-color {
+  border-color: var(--wp--preset--color--hairline) !important;
+}
+.has-clay-color {
+  color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-background-color {
+  background-color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-border-color {
+  border-color: var(--wp--preset--color--clay) !important;
+}
+.has-charcoal-color {
+  color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-background-color {
+  background-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-border-color {
+  border-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-contrast-color {
+  color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-background-color {
+  background-color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-border-color {
+  border-color: var(--wp--preset--color--contrast) !important;
+}
+.has-slate-color {
+  color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-background-color {
+  background-color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-border-color {
+  border-color: var(--wp--preset--color--slate) !important;
+}
+.has-ash-color {
+  color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-background-color {
+  background-color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-border-color {
+  border-color: var(--wp--preset--color--ash) !important;
+}
+.has-sage-color {
+  color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-background-color {
+  background-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+  border-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+  color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-background-color {
+  background-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-border-color {
+  border-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-ink-color {
+  color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-background-color {
+  background-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-border-color {
+  border-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sky-color {
+  color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-background-color {
+  background-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+  border-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+  color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-background-color {
+  background-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-border-color {
+  border-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-ink-color {
+  color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-background-color {
+  background-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-border-color {
+  border-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-lavender-color {
+  color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-background-color {
+  background-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+  border-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+  color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-background-color {
+  background-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-border-color {
+  border-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-ink-color {
+  color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-background-color {
+  background-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-border-color {
+  border-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-peach-color {
+  color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-background-color {
+  background-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+  border-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+  color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-background-color {
+  background-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-border-color {
+  border-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-ink-color {
+  color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-background-color {
+  background-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-border-color {
+  border-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-rose-color {
+  color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-background-color {
+  background-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+  border-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+  color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-background-color {
+  background-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-border-color {
+  border-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-ink-color {
+  color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-background-color {
+  background-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-border-color {
+  border-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-sage-cta-color {
+  color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-background-color {
+  background-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-border-color {
+  border-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-lavender-cta-color {
+  color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-background-color {
+  background-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-border-color {
+  border-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-sky-cta-color {
+  color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-background-color {
+  background-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-border-color {
+  border-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-small-font-size {
+  font-size: var(--wp--preset--font-size--small) !important;
+}
+.has-medium-font-size {
+  font-size: var(--wp--preset--font-size--medium) !important;
+}
+.has-large-font-size {
+  font-size: var(--wp--preset--font-size--large) !important;
+}
+.has-x-large-font-size {
+  font-size: var(--wp--preset--font-size--x-large) !important;
+}
+.has-xx-large-font-size {
+  font-size: var(--wp--preset--font-size--xx-large) !important;
+}
+.has-huge-font-size {
+  font-size: var(--wp--preset--font-size--huge) !important;
+}
+.has-sans-font-family {
+  font-family: var(--wp--preset--font-family--sans) !important;
+}
+.has-display-font-family {
+  font-family: var(--wp--preset--font-family--display) !important;
+}
+.has-mono-font-family {
+  font-family: var(--wp--preset--font-family--mono) !important;
+}
+</style>
+<style id="gutenberg-global-styles">body {
+  --wp--style--block-gap: 1.5rem;
+  --wp--style--global--content-size: 820px;
+  --wp--style--global--wide-size: 992px;
+}
+:root :where(.is-layout-flow) > * {
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+:root :where(.is-layout-flow) > * + * {
+  margin-block-start: 1.5rem;
+  margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * {
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * + * {
+  margin-block-start: 1.5rem;
+  margin-block-end: 0;
+}
+:root :where(.is-layout-flex) {
+  gap: 1.5rem;
+}
+:root :where(.is-layout-grid) {
+  gap: 1.5rem;
+}
+:root :where(.is-layout-flow) > .alignleft {
+  float: left;
+  margin-inline-start: 0;
+  margin-inline-end: 2em;
+}
+:root :where(.is-layout-flow) > .alignright {
+  float: right;
+  margin-inline-start: 2em;
+  margin-inline-end: 0;
+}
+:root :where(.is-layout-flow) > .aligncenter {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignleft {
+  float: left;
+  margin-inline-start: 0;
+  margin-inline-end: 2em;
+}
+:root :where(.is-layout-constrained) > .alignright {
+  float: right;
+  margin-inline-start: 2em;
+  margin-inline-end: 0;
+}
+:root :where(.is-layout-constrained) > .aligncenter {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+  max-width: var(--wp--style--global--content-size);
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignwide {
+  max-width: var(--wp--style--global--wide-size);
+}
+:root :where(.is-layout-flex) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+:root :where(.is-layout-flex) > * {
+  margin: 0;
+}
+:root :where(.is-layout-grid) {
+  display: grid;
+}
+:root :where(.is-layout-grid) > * {
+  margin: 0;
+}
+body {
+  color: #26282C;
+  background-color: #FFFFFF;
+  font-size: 1rem;
+  font-family: var(--wp--preset--font-family--sans);
+  line-height: 1.7;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--wp--preset--font-family--display);
+  font-weight: 500;
+}
+a:where(:not(.wp-element-button)) {
+  color: #26282C;
+  text-decoration: underline;
+}
+</style>
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/core/misc/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="canonical" href="https://sandervancamp.be/node/1" />
+<link rel="shortlink" href="https://sandervancamp.be/node/1" />
+
+    <title>Home | Drush Site-Install</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_XSi1vxj7UeUle8C9tt-_6iDKOaW654t43lWAzmU11jY.css?language=en&amp;theme=sandervancamp&amp;libraries=eJwrriwuSc3VT0osTtUpJo0NALKpFtw&amp;category=base" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_iTwyerUAK6NjrbdAcQk37iMGhlurqObLrH9Rt_dSc0k.css?delta=2&amp;language=en&amp;theme=sandervancamp&amp;include=eJwrTsxLSS0qS8xLTswt0E9JLc5Mz9MtriwuSc3VgVD6SYnFqTrppSWpeUmpRenxIK5-ek5-UmIOAO58GAM" />
+
+    
+    <script>
+    (function () {
+      var s;
+      try { s = localStorage.getItem('gutenberg_base_dark_mode'); } catch (e) {}
+      if (s === 'dark' || (!s && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+    </script>
+  </head>
+  <body class="path-frontpage page-node-type-page">
+    <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="page-wrapper" id="top">
+
+      <header class="site-header" role="banner">
+      <div class="container site-header__inner">
+        
+  <div class="region region--header">
+    
+<div id="block-sandervancamp-page-title" hidden class="block block-core block-page-title-block">
+  
+    
+      <div class="block__content">
+      
+    </div>
+  </div>
+
+  </div>
+
+
+        <div class="site-header__actions">
+          
+
+          
+          <button class="header-search dark-mode-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+            <span class="icon icon-moon" aria-hidden="true"></span>
+            <span class="icon icon-sun" aria-hidden="true"></span>
+            <span class="dark-mode-toggle__label">Switch to dark mode</span>
+          </button>
+
+                  </div>
+      </div>
+
+          </header>
+  
+  <main id="main-content" class="main-content" tabindex="-1">
+          <div class="container region-highlighted">
+        
+  <div class="region region--highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+      </div>
+    
+    
+    
+          
+  <div class="region region--content">
+    
+<div id="block-sandervancamp-content" class="block block-system block-system-main-block">
+  
+    
+      <div class="block__content">
+      
+  <article class="node node--type-page node--view-mode-full">
+
+          
+            
+    
+    <div class="node__content region-content">
+            <div class="layout-content entry-content is-layout-constrained">
+<div class="wp-block-sandervancamp-home-hero alignwide"><div class="wp-block-sandervancamp-home-hero__layout"><div class="wp-block-sandervancamp-home-hero__copy"><div class="wp-block-sandervancamp-home-hero__eyebrow-row"><span class="wp-block-sandervancamp-home-hero__eyebrow-line" aria-hidden="true"></span><p class="wp-block-sandervancamp-home-hero__eyebrow">DRUPAL · PHP · INTEGRATIONS</p></div><h1 class="wp-block-sandervancamp-home-hero__heading">Drupal developer with a product owner's view.</h1><p class="wp-block-sandervancamp-home-hero__lead">I work on Drupal and PHP back ends, integrations, and the technical decisions around them. Since 2017 I have worked across development, product ownership, and project follow-up.</p><div class="wp-block-sandervancamp-home-hero__actions"><a class="wp-block-button__link wp-element-button wp-block-sandervancamp-home-hero__button" href="#">Contact</a></div></div><aside class="wp-block-sandervancamp-home-hero__panel"><div class="wp-block-sandervancamp-home-hero__panel-head"><h2 class="wp-block-sandervancamp-home-hero__panel-heading">At a glance</h2><span class="wp-block-sandervancamp-home-hero__panel-mark" aria-hidden="true"></span></div><dl class="wp-block-sandervancamp-home-hero__panel-list"><div class="wp-block-sandervancamp-home-hero__panel-row"><dt class="wp-block-sandervancamp-home-hero__panel-label">ROLE</dt><dd class="wp-block-sandervancamp-home-hero__panel-value">Drupal developer / product owner</dd></div><div class="wp-block-sandervancamp-home-hero__panel-row"><dt class="wp-block-sandervancamp-home-hero__panel-label">EXPERIENCE</dt><dd class="wp-block-sandervancamp-home-hero__panel-value">Web development since 2017</dd></div><div class="wp-block-sandervancamp-home-hero__panel-row"><dt class="wp-block-sandervancamp-home-hero__panel-label">FOCUS</dt><dd class="wp-block-sandervancamp-home-hero__panel-value">Drupal, PHP, integrations</dd></div><div class="wp-block-sandervancamp-home-hero__panel-row"><dt class="wp-block-sandervancamp-home-hero__panel-label">BASED</dt><dd class="wp-block-sandervancamp-home-hero__panel-value">Belgium, Antwerp area</dd></div></dl></aside></div></div>
+
+
+<div class="wp-block-sandervancamp-about alignwide"><div class="wp-block-sandervancamp-about__layout"><header class="wp-block-sandervancamp-about__rail"><span class="wp-block-sandervancamp-about__number">01</span><span class="wp-block-sandervancamp-about__label">ABOUT</span><span class="wp-block-sandervancamp-about__rail-rule" aria-hidden="true"></span></header><div class="wp-block-sandervancamp-about__body"><h2 class="wp-block-sandervancamp-about__heading">A little about me.</h2><div class="wp-block-sandervancamp-about__prose"><p>I have been working in web development since 2017. Most of my work is on the back end: Drupal and PHP applications, Symfony components and middleware, and integrations with CRM, PIM, and e-commerce systems.</p><p>Alongside development, I have taken responsibility for technical decisions, code quality, estimates, and client follow-up. That means translating business needs into technical solutions that remain maintainable.</p></div><div class="wp-block-sandervancamp-about__outside"><span class="wp-block-sandervancamp-about__outside-label">Outside of work</span><p class="wp-block-sandervancamp-about__outside-text">Guitar · Cycling · Hiking · Travel · Plants </p></div></div></div></div></div>
+  
+    </div>
+
+  </article>
+
+    </div>
+  </div>
+
+  </div>
+
+    
+      </main>
+
+  
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/1","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"2d22b34fb9026ead4682baff1b8ceeaecafc1f5bcf53c81b8db43c39ac8005ab"}}</script>
+<script src="/sites/default/files/js/js_UtrboFxaCLLLQrk9cHR9R8gy2T-2GOZhOQ-fp1Raw8w.js?language=en&amp;theme=sandervancamp&amp;libraries=eJxLzi9K1U8pKi1IzAlOLSnJzEsv1klGiAEAw90MPg"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/sites/default/files/js/js_xXJAJrCUCiX7fO0AoBvLZ01kq9L2FS5FKnJk57e9Ijk.js?language=en&amp;theme=sandervancamp&amp;libraries=eJxLLy1JzUtKLUqPT0osTtVPSSzK1s3NT0nVSUeVSM_JT0rMAQCn9BHq"></script>
+
+  </body>
+</html>
