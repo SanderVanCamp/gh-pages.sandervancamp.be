@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8" /><link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/style.css" media="all" /><link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/theme.css" media="all" /><link rel="stylesheet" href="/modules/contrib/gutenberg/css/blocks-view.css" media="all" /><style id="gutenberg-presets">body {
+--wp--preset--color--alabaster: #FFFFFF;
+--wp--preset--color--card: #FFFFFF;
+--wp--preset--color--porcelain: #F7F7F6;
+--wp--preset--color--stone: #EFEFEE;
+--wp--preset--color--hairline: #E6E6E4;
+--wp--preset--color--clay: #CFCFCC;
+--wp--preset--color--charcoal: #26282C;
+--wp--preset--color--contrast: #26282C;
+--wp--preset--color--slate: #585C65;
+--wp--preset--color--ash: #8A8E98;
+--wp--preset--color--sage: #EDF4EE;
+--wp--preset--color--sage-border: #C5DEC9;
+--wp--preset--color--sage-ink: #2B5939;
+--wp--preset--color--sky: #EAF2F8;
+--wp--preset--color--sky-border: #C2D9EB;
+--wp--preset--color--sky-ink: #264E6E;
+--wp--preset--color--lavender: #EFEBF7;
+--wp--preset--color--lavender-border: #D4CBEB;
+--wp--preset--color--lavender-ink: #473A6B;
+--wp--preset--color--peach: #F9EFE7;
+--wp--preset--color--peach-border: #E8D1BC;
+--wp--preset--color--peach-ink: #7A4B24;
+--wp--preset--color--rose: #F8ECEE;
+--wp--preset--color--rose-border: #E6C4C8;
+--wp--preset--color--rose-ink: #732C35;
+--wp--preset--color--sage-cta: #EDF4EE;
+--wp--preset--color--lavender-cta: #EFEBF7;
+--wp--preset--color--sky-cta: #EAF2F8;
+--wp--preset--font-size--small: 0.8125rem;
+--wp--preset--font-size--medium: 1rem;
+--wp--preset--font-size--large: 1.125rem;
+--wp--preset--font-size--x-large: 1.5rem;
+--wp--preset--font-size--xx-large: 2rem;
+--wp--preset--font-size--huge: clamp(1.875rem, 4vw, 2.625rem);
+--wp--preset--font-family--sans: 'DM Sans', sans-serif;
+--wp--preset--font-family--display: 'Outfit', sans-serif;
+--wp--preset--font-family--mono: 'JetBrains Mono', monospace;
+--wp--preset--spacing--20: 0.5rem;
+--wp--preset--spacing--30: 0.75rem;
+--wp--preset--spacing--40: 1rem;
+--wp--preset--spacing--50: 1.5rem;
+--wp--preset--spacing--60: 2rem;
+--wp--preset--spacing--70: 3rem;
+--wp--preset--spacing--80: 5rem;
+}
+.has-alabaster-color {
+color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-background-color {
+background-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-border-color {
+border-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-card-color {
+color: var(--wp--preset--color--card) !important;
+}
+.has-card-background-color {
+background-color: var(--wp--preset--color--card) !important;
+}
+.has-card-border-color {
+border-color: var(--wp--preset--color--card) !important;
+}
+.has-porcelain-color {
+color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-background-color {
+background-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-border-color {
+border-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-stone-color {
+color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-background-color {
+background-color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-border-color {
+border-color: var(--wp--preset--color--stone) !important;
+}
+.has-hairline-color {
+color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-background-color {
+background-color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-border-color {
+border-color: var(--wp--preset--color--hairline) !important;
+}
+.has-clay-color {
+color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-background-color {
+background-color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-border-color {
+border-color: var(--wp--preset--color--clay) !important;
+}
+.has-charcoal-color {
+color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-background-color {
+background-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-border-color {
+border-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-contrast-color {
+color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-background-color {
+background-color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-border-color {
+border-color: var(--wp--preset--color--contrast) !important;
+}
+.has-slate-color {
+color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-background-color {
+background-color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-border-color {
+border-color: var(--wp--preset--color--slate) !important;
+}
+.has-ash-color {
+color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-background-color {
+background-color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-border-color {
+border-color: var(--wp--preset--color--ash) !important;
+}
+.has-sage-color {
+color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-background-color {
+background-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+border-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-background-color {
+background-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-border-color {
+border-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-ink-color {
+color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-background-color {
+background-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-border-color {
+border-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sky-color {
+color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-background-color {
+background-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+border-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-background-color {
+background-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-border-color {
+border-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-ink-color {
+color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-background-color {
+background-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-border-color {
+border-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-lavender-color {
+color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-background-color {
+background-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+border-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-background-color {
+background-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-border-color {
+border-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-ink-color {
+color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-background-color {
+background-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-border-color {
+border-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-peach-color {
+color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-background-color {
+background-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+border-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-background-color {
+background-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-border-color {
+border-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-ink-color {
+color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-background-color {
+background-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-border-color {
+border-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-rose-color {
+color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-background-color {
+background-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+border-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-background-color {
+background-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-border-color {
+border-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-ink-color {
+color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-background-color {
+background-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-border-color {
+border-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-sage-cta-color {
+color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-background-color {
+background-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-border-color {
+border-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-lavender-cta-color {
+color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-background-color {
+background-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-border-color {
+border-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-sky-cta-color {
+color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-background-color {
+background-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-border-color {
+border-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-small-font-size {
+font-size: var(--wp--preset--font-size--small) !important;
+}
+.has-medium-font-size {
+font-size: var(--wp--preset--font-size--medium) !important;
+}
+.has-large-font-size {
+font-size: var(--wp--preset--font-size--large) !important;
+}
+.has-x-large-font-size {
+font-size: var(--wp--preset--font-size--x-large) !important;
+}
+.has-xx-large-font-size {
+font-size: var(--wp--preset--font-size--xx-large) !important;
+}
+.has-huge-font-size {
+font-size: var(--wp--preset--font-size--huge) !important;
+}
+.has-sans-font-family {
+font-family: var(--wp--preset--font-family--sans) !important;
+}
+.has-display-font-family {
+font-family: var(--wp--preset--font-family--display) !important;
+}
+.has-mono-font-family {
+font-family: var(--wp--preset--font-family--mono) !important;
+}
+</style><style id="gutenberg-global-styles">body {
+--wp--style--block-gap: 1.5rem;
+--wp--style--global--content-size: 820px;
+--wp--style--global--wide-size: 992px;
+}
+:root :where(.is-layout-flow) > * {
+margin-block-start: 0;
+margin-block-end: 0;
+}
+:root :where(.is-layout-flow) > * + * {
+margin-block-start: 1.5rem;
+margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * {
+margin-block-start: 0;
+margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * + * {
+margin-block-start: 1.5rem;
+margin-block-end: 0;
+}
+:root :where(.is-layout-flex) {
+gap: 1.5rem;
+}
+:root :where(.is-layout-grid) {
+gap: 1.5rem;
+}
+:root :where(.is-layout-flow) > .alignleft {
+float: left;
+margin-inline-start: 0;
+margin-inline-end: 2em;
+}
+:root :where(.is-layout-flow) > .alignright {
+float: right;
+margin-inline-start: 2em;
+margin-inline-end: 0;
+}
+:root :where(.is-layout-flow) > .aligncenter {
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignleft {
+float: left;
+margin-inline-start: 0;
+margin-inline-end: 2em;
+}
+:root :where(.is-layout-constrained) > .alignright {
+float: right;
+margin-inline-start: 2em;
+margin-inline-end: 0;
+}
+:root :where(.is-layout-constrained) > .aligncenter {
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+max-width: var(--wp--style--global--content-size);
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignwide {
+max-width: var(--wp--style--global--wide-size);
+}
+:root :where(.is-layout-flex) {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+}
+:root :where(.is-layout-flex) > * {
+margin: 0;
+}
+:root :where(.is-layout-grid) {
+display: grid;
+}
+:root :where(.is-layout-grid) > * {
+margin: 0;
+}
+body {
+color: #26282C;
+background-color: #FFFFFF;
+font-size: 1rem;
+font-family: var(--wp--preset--font-family--sans);
+line-height: 1.7;
+}
+h1, h2, h3, h4, h5, h6 {
+font-family: var(--wp--preset--font-family--display);
+font-weight: 500;
+}
+a:where(:not(.wp-element-button)) {
+color: #26282C;
+text-decoration: underline;
+}
+</style><meta name="Generator" content="Drupal 11 (https://www.drupal.org)" /><meta name="MobileOptimized" content="width" /><meta name="HandheldFriendly" content="true" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="icon" href="/core/misc/favicon.ico" type="image/vnd.microsoft.icon" /><link rel="canonical" href="https://sandervancamp.be/contact" /><link rel="shortlink" href="https://sandervancamp.be/node/3" /><title>Contact | Sander Van Camp</title><link rel="stylesheet" media="all" href="/sites/default/files/css/css_XSi1vxj7UeUle8C9tt-_6iDKOaW654t43lWAzmU11jY.css?language=en&amp;theme=sandervancamp&amp;libraries=eJwrriwuSc3VT0osTtUpJo0NALKpFtw&amp;category=base" /><link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" /><link rel="stylesheet" media="all" href="/sites/default/files/css/css_zzQObgaOASL0b3jbKH6hQJTxt9PXSuT6jtcyS9amVvM.css?delta=2&amp;language=en&amp;theme=sandervancamp&amp;include=eJwrTsxLSS0qS8xLTswt0E9JLc5Mz9MtriwuSc3VgVD6SYnFqTrppSWpeUmpRenxIK5-ek5-UmIOAO58GAM" /></head><body class="path-node page-node-type-page"> <a href="#main-content" class="visually-hidden focusable skip-link"> Skip to main content </a><div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas><div class="page-wrapper" id="top"> <header class="site-header" role="banner"><div class="container site-header__inner"><div class="region region--header"><div id="block-sandervancamp-site-branding" class="block--branding block block-system block-system-branding-block"> <a class="site-branding" href="/" rel="home" title="Home"> <svg class="site-branding__logo" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"> <path d="M2.5 7H7.5M2.5 7V11.5H7.5V16.5H2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> <path d="M9.5 7L12 16.5L14.5 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> <path d="M21.5 7H16.5V16.5H21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> </svg> <span class="site-branding__name"> Sander Van Camp </span> </a></div></div><div class="site-header__actions"> <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"> <span class="icon icon-menu" aria-hidden="true"></span> <span class="site-nav-toggle__label">Menu</span> </button> <a class="button button--small button--primary site-header__cta" href="/contact">Contact</a></div><div id="site-nav" class="site-header__nav"><div class="region region--primary-menu"> <nav role="navigation" aria-labelledby="block-sandervancamp-main-menu-menu" id="block-sandervancamp-main-menu" class="block block-menu block-menu--main"><h2 class="visually-hidden block__title" id="block-sandervancamp-main-menu-menu">Main navigation</h2><ul class="menu menu--header"><li class="menu-item"> <a href="/about" class="menu__link" data-drupal-link-system-path="node/4">About</a></li><li class="menu-item"> <a href="/#skills" class="menu__link" data-drupal-link-system-path="&lt;front&gt;">Stack &amp; skills</a></li><li class="menu-item menu-item--active-trail"> <a href="/contact" class="menu__link is-active" data-drupal-link-system-path="node/3">Contact</a></li></ul> </nav></div></div></div> </header> <main id="main-content" class="main-content" tabindex="-1"><div class="container region-highlighted"><div class="region region--highlighted"><div data-drupal-messages-fallback class="hidden"></div></div></div><div class="region region--content"><div id="block-sandervancamp-content" class="block block-system block-system-main-block"><div class="block__content"> <article class="node node--type-page node--view-mode-full"><div class="node__content region-content"><div class="layout-content entry-content is-layout-constrained"><div class="wp-block-sandervancamp-home-hero alignwide"><div class="wp-block-sandervancamp-home-hero__layout"><div class="wp-block-sandervancamp-home-hero__copy"><div class="wp-block-sandervancamp-home-hero__eyebrow-row"><span class="wp-block-sandervancamp-home-hero__eyebrow-line" aria-hidden="true"></span><p class="wp-block-sandervancamp-home-hero__eyebrow">Contact</p></div><h1 class="wp-block-sandervancamp-home-hero__heading">Get in touch.</h1><p class="wp-block-sandervancamp-home-hero__lead">Questions about a project, a collaboration, or a technical challenge? Reach out directly by email or phone.</p></div></div></div> <section class="wp-block-sandervancamp-contact-details alignwide"><div class="wp-block-sandervancamp-contact-details__layout"><header class="wp-block-sandervancamp-contact-details__rail"><span class="wp-block-sandervancamp-contact-details__number">01</span><span class="wp-block-sandervancamp-contact-details__label">Details</span><span class="wp-block-sandervancamp-contact-details__rail-rule" aria-hidden="true"></span></header><div class="wp-block-sandervancamp-contact-details__body"><h2 class="wp-block-sandervancamp-contact-details__heading">Contact details.</h2><dl class="wp-block-sandervancamp-contact-details__details"><div class="wp-block-sandervancamp-contact-details__item"><dt>Email</dt><dd><a href="mailto:sandervancamp@outlook.com">sandervancamp@outlook.com</a></dd></div><div class="wp-block-sandervancamp-contact-details__item"><dt>Phone</dt><dd><a href="tel:+32474831680">+32 4 74 83 16 80</a></dd></div><div class="wp-block-sandervancamp-contact-details__item"><dt>Address</dt><dd><span class="wp-block-sandervancamp-contact-details__line">Jennevallaan 29</span><span class="wp-block-sandervancamp-contact-details__line">2530 Boechout</span><span class="wp-block-sandervancamp-contact-details__line">Belgium</span></dd></div><div class="wp-block-sandervancamp-contact-details__item"><dt>VAT</dt><dd>BE0784.822.446</dd></div></dl><div class="wp-block-sandervancamp-contact-details__profiles"><span class="wp-block-sandervancamp-contact-details__profiles-label">Profiles</span><nav class="wp-block-sandervancamp-contact-details__profiles-links" aria-label="Profiles"><a href="https://www.linkedin.com/in/sandervancamp/" rel="me">LinkedIn</a><a href="https://www.drupal.org/u/sandervancamp" rel="me">Drupal.org</a></nav></div></div></div></section></div></div> </article></div></div></div> </main> <footer class="site-footer" role="contentinfo"><div class="container site-footer__inner"><p class="site-footer__brand"> Sander Van Camp <span>Drupal developer · Product owner · Belgium</span></p><div class="site-footer__aside"><div class="region region--footer"> <nav role="navigation" aria-labelledby="block-sandervancamp-footer-menu-menu" id="block-sandervancamp-footer-menu" class="block block-menu block-menu--footer"><h2 class="visually-hidden block__title" id="block-sandervancamp-footer-menu-menu">Footer</h2><ul class="menu menu--footer"><li class="menu-item"> <a href="https://www.linkedin.com/in/sandervancamp/" rel="me" class="menu__link">LinkedIn</a></li><li class="menu-item"> <a href="https://www.drupal.org/u/sandervancamp" rel="me" class="menu__link">Drupal.org</a></li></ul> </nav></div><p class="site-footer__meta">© 2026</p></div></div> </footer></div></div><script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/3","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"2d22b34fb9026ead4682baff1b8ceeaecafc1f5bcf53c81b8db43c39ac8005ab"}}</script><script src="/sites/default/files/js/js_UtrboFxaCLLLQrk9cHR9R8gy2T-2GOZhOQ-fp1Raw8w.js?language=en&amp;theme=sandervancamp&amp;libraries=eJxLzi9K1U8pKi1IzAlOLSnJzEsv1klGiAEAw90MPg"></script><script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script><script src="/sites/default/files/js/js_lVMKgsDVaQIcdjKFTzCXj2CudFN23q7FC66nFyy5iNc.js?language=en&amp;theme=sandervancamp&amp;libraries=eJwFwYkJACAMBLCFBEeSq5ZSqKf4zW9i9yhFlxXB1mwxBJE22HQ9sKLPTDw3HB_8rTISTA"></script></body></html>

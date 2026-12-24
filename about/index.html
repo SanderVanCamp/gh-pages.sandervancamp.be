@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8" /><link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/style.css" media="all" /><link rel="stylesheet" href="/modules/contrib/gutenberg/js/vendor/gutenberg/block-library/theme.css" media="all" /><link rel="stylesheet" href="/modules/contrib/gutenberg/css/blocks-view.css" media="all" /><style id="gutenberg-presets">body {
+--wp--preset--color--alabaster: #FFFFFF;
+--wp--preset--color--card: #FFFFFF;
+--wp--preset--color--porcelain: #F7F7F6;
+--wp--preset--color--stone: #EFEFEE;
+--wp--preset--color--hairline: #E6E6E4;
+--wp--preset--color--clay: #CFCFCC;
+--wp--preset--color--charcoal: #26282C;
+--wp--preset--color--contrast: #26282C;
+--wp--preset--color--slate: #585C65;
+--wp--preset--color--ash: #8A8E98;
+--wp--preset--color--sage: #EDF4EE;
+--wp--preset--color--sage-border: #C5DEC9;
+--wp--preset--color--sage-ink: #2B5939;
+--wp--preset--color--sky: #EAF2F8;
+--wp--preset--color--sky-border: #C2D9EB;
+--wp--preset--color--sky-ink: #264E6E;
+--wp--preset--color--lavender: #EFEBF7;
+--wp--preset--color--lavender-border: #D4CBEB;
+--wp--preset--color--lavender-ink: #473A6B;
+--wp--preset--color--peach: #F9EFE7;
+--wp--preset--color--peach-border: #E8D1BC;
+--wp--preset--color--peach-ink: #7A4B24;
+--wp--preset--color--rose: #F8ECEE;
+--wp--preset--color--rose-border: #E6C4C8;
+--wp--preset--color--rose-ink: #732C35;
+--wp--preset--color--sage-cta: #EDF4EE;
+--wp--preset--color--lavender-cta: #EFEBF7;
+--wp--preset--color--sky-cta: #EAF2F8;
+--wp--preset--font-size--small: 0.8125rem;
+--wp--preset--font-size--medium: 1rem;
+--wp--preset--font-size--large: 1.125rem;
+--wp--preset--font-size--x-large: 1.5rem;
+--wp--preset--font-size--xx-large: 2rem;
+--wp--preset--font-size--huge: clamp(1.875rem, 4vw, 2.625rem);
+--wp--preset--font-family--sans: 'DM Sans', sans-serif;
+--wp--preset--font-family--display: 'Outfit', sans-serif;
+--wp--preset--font-family--mono: 'JetBrains Mono', monospace;
+--wp--preset--spacing--20: 0.5rem;
+--wp--preset--spacing--30: 0.75rem;
+--wp--preset--spacing--40: 1rem;
+--wp--preset--spacing--50: 1.5rem;
+--wp--preset--spacing--60: 2rem;
+--wp--preset--spacing--70: 3rem;
+--wp--preset--spacing--80: 5rem;
+}
+.has-alabaster-color {
+color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-background-color {
+background-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-alabaster-border-color {
+border-color: var(--wp--preset--color--alabaster) !important;
+}
+.has-card-color {
+color: var(--wp--preset--color--card) !important;
+}
+.has-card-background-color {
+background-color: var(--wp--preset--color--card) !important;
+}
+.has-card-border-color {
+border-color: var(--wp--preset--color--card) !important;
+}
+.has-porcelain-color {
+color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-background-color {
+background-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-porcelain-border-color {
+border-color: var(--wp--preset--color--porcelain) !important;
+}
+.has-stone-color {
+color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-background-color {
+background-color: var(--wp--preset--color--stone) !important;
+}
+.has-stone-border-color {
+border-color: var(--wp--preset--color--stone) !important;
+}
+.has-hairline-color {
+color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-background-color {
+background-color: var(--wp--preset--color--hairline) !important;
+}
+.has-hairline-border-color {
+border-color: var(--wp--preset--color--hairline) !important;
+}
+.has-clay-color {
+color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-background-color {
+background-color: var(--wp--preset--color--clay) !important;
+}
+.has-clay-border-color {
+border-color: var(--wp--preset--color--clay) !important;
+}
+.has-charcoal-color {
+color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-background-color {
+background-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-charcoal-border-color {
+border-color: var(--wp--preset--color--charcoal) !important;
+}
+.has-contrast-color {
+color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-background-color {
+background-color: var(--wp--preset--color--contrast) !important;
+}
+.has-contrast-border-color {
+border-color: var(--wp--preset--color--contrast) !important;
+}
+.has-slate-color {
+color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-background-color {
+background-color: var(--wp--preset--color--slate) !important;
+}
+.has-slate-border-color {
+border-color: var(--wp--preset--color--slate) !important;
+}
+.has-ash-color {
+color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-background-color {
+background-color: var(--wp--preset--color--ash) !important;
+}
+.has-ash-border-color {
+border-color: var(--wp--preset--color--ash) !important;
+}
+.has-sage-color {
+color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-background-color {
+background-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+border-color: var(--wp--preset--color--sage) !important;
+}
+.has-sage-border-color {
+color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-background-color {
+background-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-border-border-color {
+border-color: var(--wp--preset--color--sage-border) !important;
+}
+.has-sage-ink-color {
+color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-background-color {
+background-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sage-ink-border-color {
+border-color: var(--wp--preset--color--sage-ink) !important;
+}
+.has-sky-color {
+color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-background-color {
+background-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+border-color: var(--wp--preset--color--sky) !important;
+}
+.has-sky-border-color {
+color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-background-color {
+background-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-border-border-color {
+border-color: var(--wp--preset--color--sky-border) !important;
+}
+.has-sky-ink-color {
+color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-background-color {
+background-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-sky-ink-border-color {
+border-color: var(--wp--preset--color--sky-ink) !important;
+}
+.has-lavender-color {
+color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-background-color {
+background-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+border-color: var(--wp--preset--color--lavender) !important;
+}
+.has-lavender-border-color {
+color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-background-color {
+background-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-border-border-color {
+border-color: var(--wp--preset--color--lavender-border) !important;
+}
+.has-lavender-ink-color {
+color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-background-color {
+background-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-lavender-ink-border-color {
+border-color: var(--wp--preset--color--lavender-ink) !important;
+}
+.has-peach-color {
+color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-background-color {
+background-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+border-color: var(--wp--preset--color--peach) !important;
+}
+.has-peach-border-color {
+color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-background-color {
+background-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-border-border-color {
+border-color: var(--wp--preset--color--peach-border) !important;
+}
+.has-peach-ink-color {
+color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-background-color {
+background-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-peach-ink-border-color {
+border-color: var(--wp--preset--color--peach-ink) !important;
+}
+.has-rose-color {
+color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-background-color {
+background-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+border-color: var(--wp--preset--color--rose) !important;
+}
+.has-rose-border-color {
+color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-background-color {
+background-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-border-border-color {
+border-color: var(--wp--preset--color--rose-border) !important;
+}
+.has-rose-ink-color {
+color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-background-color {
+background-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-rose-ink-border-color {
+border-color: var(--wp--preset--color--rose-ink) !important;
+}
+.has-sage-cta-color {
+color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-background-color {
+background-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-sage-cta-border-color {
+border-color: var(--wp--preset--color--sage-cta) !important;
+}
+.has-lavender-cta-color {
+color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-background-color {
+background-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-lavender-cta-border-color {
+border-color: var(--wp--preset--color--lavender-cta) !important;
+}
+.has-sky-cta-color {
+color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-background-color {
+background-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-sky-cta-border-color {
+border-color: var(--wp--preset--color--sky-cta) !important;
+}
+.has-small-font-size {
+font-size: var(--wp--preset--font-size--small) !important;
+}
+.has-medium-font-size {
+font-size: var(--wp--preset--font-size--medium) !important;
+}
+.has-large-font-size {
+font-size: var(--wp--preset--font-size--large) !important;
+}
+.has-x-large-font-size {
+font-size: var(--wp--preset--font-size--x-large) !important;
+}
+.has-xx-large-font-size {
+font-size: var(--wp--preset--font-size--xx-large) !important;
+}
+.has-huge-font-size {
+font-size: var(--wp--preset--font-size--huge) !important;
+}
+.has-sans-font-family {
+font-family: var(--wp--preset--font-family--sans) !important;
+}
+.has-display-font-family {
+font-family: var(--wp--preset--font-family--display) !important;
+}
+.has-mono-font-family {
+font-family: var(--wp--preset--font-family--mono) !important;
+}
+</style><style id="gutenberg-global-styles">body {
+--wp--style--block-gap: 1.5rem;
+--wp--style--global--content-size: 820px;
+--wp--style--global--wide-size: 992px;
+}
+:root :where(.is-layout-flow) > * {
+margin-block-start: 0;
+margin-block-end: 0;
+}
+:root :where(.is-layout-flow) > * + * {
+margin-block-start: 1.5rem;
+margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * {
+margin-block-start: 0;
+margin-block-end: 0;
+}
+:root :where(.is-layout-constrained) > * + * {
+margin-block-start: 1.5rem;
+margin-block-end: 0;
+}
+:root :where(.is-layout-flex) {
+gap: 1.5rem;
+}
+:root :where(.is-layout-grid) {
+gap: 1.5rem;
+}
+:root :where(.is-layout-flow) > .alignleft {
+float: left;
+margin-inline-start: 0;
+margin-inline-end: 2em;
+}
+:root :where(.is-layout-flow) > .alignright {
+float: right;
+margin-inline-start: 2em;
+margin-inline-end: 0;
+}
+:root :where(.is-layout-flow) > .aligncenter {
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignleft {
+float: left;
+margin-inline-start: 0;
+margin-inline-end: 2em;
+}
+:root :where(.is-layout-constrained) > .alignright {
+float: right;
+margin-inline-start: 2em;
+margin-inline-end: 0;
+}
+:root :where(.is-layout-constrained) > .aligncenter {
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+max-width: var(--wp--style--global--content-size);
+margin-left: auto !important;
+margin-right: auto !important;
+}
+:root :where(.is-layout-constrained) > .alignwide {
+max-width: var(--wp--style--global--wide-size);
+}
+:root :where(.is-layout-flex) {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+}
+:root :where(.is-layout-flex) > * {
+margin: 0;
+}
+:root :where(.is-layout-grid) {
+display: grid;
+}
+:root :where(.is-layout-grid) > * {
+margin: 0;
+}
+body {
+color: #26282C;
+background-color: #FFFFFF;
+font-size: 1rem;
+font-family: var(--wp--preset--font-family--sans);
+line-height: 1.7;
+}
+h1, h2, h3, h4, h5, h6 {
+font-family: var(--wp--preset--font-family--display);
+font-weight: 500;
+}
+a:where(:not(.wp-element-button)) {
+color: #26282C;
+text-decoration: underline;
+}
+</style><meta name="Generator" content="Drupal 11 (https://www.drupal.org)" /><meta name="MobileOptimized" content="width" /><meta name="HandheldFriendly" content="true" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="icon" href="/core/misc/favicon.ico" type="image/vnd.microsoft.icon" /><link rel="canonical" href="https://sandervancamp.be/about" /><link rel="shortlink" href="https://sandervancamp.be/node/4" /><title>About | Sander Van Camp</title><link rel="stylesheet" media="all" href="/sites/default/files/css/css_XSi1vxj7UeUle8C9tt-_6iDKOaW654t43lWAzmU11jY.css?language=en&amp;theme=sandervancamp&amp;libraries=eJwrriwuSc3VT0osTtUpJo0NALKpFtw&amp;category=base" /><link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" /><link rel="stylesheet" media="all" href="/sites/default/files/css/css_zzQObgaOASL0b3jbKH6hQJTxt9PXSuT6jtcyS9amVvM.css?delta=2&amp;language=en&amp;theme=sandervancamp&amp;include=eJwrTsxLSS0qS8xLTswt0E9JLc5Mz9MtriwuSc3VgVD6SYnFqTrppSWpeUmpRenxIK5-ek5-UmIOAO58GAM" /></head><body class="path-node page-node-type-page"> <a href="#main-content" class="visually-hidden focusable skip-link"> Skip to main content </a><div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas><div class="page-wrapper" id="top"> <header class="site-header" role="banner"><div class="container site-header__inner"><div class="region region--header"><div id="block-sandervancamp-site-branding" class="block--branding block block-system block-system-branding-block"> <a class="site-branding" href="/" rel="home" title="Home"> <svg class="site-branding__logo" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"> <path d="M2.5 7H7.5M2.5 7V11.5H7.5V16.5H2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> <path d="M9.5 7L12 16.5L14.5 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> <path d="M21.5 7H16.5V16.5H21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/> </svg> <span class="site-branding__name"> Sander Van Camp </span> </a></div></div><div class="site-header__actions"> <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"> <span class="icon icon-menu" aria-hidden="true"></span> <span class="site-nav-toggle__label">Menu</span> </button> <a class="button button--small button--primary site-header__cta" href="/contact">Contact</a></div><div id="site-nav" class="site-header__nav"><div class="region region--primary-menu"> <nav role="navigation" aria-labelledby="block-sandervancamp-main-menu-menu" id="block-sandervancamp-main-menu" class="block block-menu block-menu--main"><h2 class="visually-hidden block__title" id="block-sandervancamp-main-menu-menu">Main navigation</h2><ul class="menu menu--header"><li class="menu-item"> <a href="/about" class="menu__link is-active" data-drupal-link-system-path="node/4" aria-current="page">About</a></li><li class="menu-item"> <a href="/#skills" class="menu__link" data-drupal-link-system-path="&lt;front&gt;">Stack &amp; skills</a></li><li class="menu-item menu-item--active-trail"> <a href="/contact" class="menu__link is-active" data-drupal-link-system-path="node/3">Contact</a></li></ul> </nav></div></div></div> </header> <main id="main-content" class="main-content" tabindex="-1"><div class="container region-highlighted"><div class="region region--highlighted"><div data-drupal-messages-fallback class="hidden"></div></div></div><div class="region region--content"><div id="block-sandervancamp-content" class="block block-system block-system-main-block"><div class="block__content"> <article class="node node--type-page node--view-mode-full"><div class="node__content region-content"><div class="layout-content entry-content is-layout-constrained"> <section class="wp-block-sandervancamp-about-hero alignwide"><div class="wp-block-sandervancamp-about-hero__inner"><div class="wp-block-sandervancamp-about-hero__eyebrow-row"><span class="wp-block-sandervancamp-about-hero__eyebrow-line" aria-hidden="true"></span><p class="wp-block-sandervancamp-about-hero__eyebrow">About me</p></div><h1 class="wp-block-sandervancamp-about-hero__heading">Hello and welcome.</h1><p class="wp-block-sandervancamp-about-hero__lead">I'm Sander, a web developer with a passion for Drupal. I believe in doing things right the first time and take pride in delivering high-quality solutions that exceed expectations.</p><ul class="wp-block-sandervancamp-about-hero__meta" aria-label="Quick facts"><li>30 years old</li><li>Boechout, Belgium</li><li>Web development since 2017</li></ul></div></section> <section class="wp-block-sandervancamp-about-chapter alignwide"><div class="wp-block-sandervancamp-about-chapter__inner"><header class="wp-block-sandervancamp-about-chapter__head"><span class="wp-block-sandervancamp-about-chapter__number">01</span><h2 class="wp-block-sandervancamp-about-chapter__title">Hello</h2></header><div class="wp-block-sandervancamp-about-chapter__prose"><p>Since 2017 I have worked across development, product ownership, and project follow-up. Most of my work is on the back end: Drupal and PHP applications, Symfony components, and integrations with CRM, PIM, and e-commerce systems. Alongside development, I take responsibility for technical decisions, code quality, estimates, and client follow-up — translating business needs into solutions that stay maintainable.</p><p>A satisfied client is what matters most to me. I believe in open communication and smooth collaboration, and I gladly take responsibility to reach the best possible result together.</p><p>Hello and welcome to my website! I'm a web developer with a passion for Drupal. As someone who is highly precise and motivated, I believe in doing things right the first time. I take pride in delivering high-quality solutions that exceed my clients' expectations.</p></div><p class="wp-block-sandervancamp-about-chapter__foot"><a class="wp-block-sandervancamp-about-chapter__link" href="/cv">See the full CV</a></p></div></section> <section class="wp-block-sandervancamp-about-values alignwide"><div class="wp-block-sandervancamp-about-values__inner"><header class="wp-block-sandervancamp-about-values__head"><span class="wp-block-sandervancamp-about-values__number">02</span><h2 class="wp-block-sandervancamp-about-values__title">How I work</h2></header><ul class="wp-block-sandervancamp-about-values__list"><li class="wp-block-sandervancamp-about-values__item"><h3 class="wp-block-sandervancamp-about-values__item-title">Precision first</h3><p class="wp-block-sandervancamp-about-values__item-text">I believe in doing things right the first time. A considered approach up front means fewer corrections later and a solution that simply keeps working.</p></li><li class="wp-block-sandervancamp-about-values__item"><h3 class="wp-block-sandervancamp-about-values__item-title">Ownership</h3><p class="wp-block-sandervancamp-about-values__item-text">I don't just write code. I take responsibility for technical decisions, code quality, estimates, and follow-up, from the first conversation to delivery.</p></li><li class="wp-block-sandervancamp-about-values__item"><h3 class="wp-block-sandervancamp-about-values__item-title">Always learning</h3><p class="wp-block-sandervancamp-about-values__item-text">I stay curious about new technologies and ways of working, so I can keep offering fresh, well-considered solutions and sharpen my skills along the way.</p></li><li class="wp-block-sandervancamp-about-values__item"><h3 class="wp-block-sandervancamp-about-values__item-title">Open communication</h3><p class="wp-block-sandervancamp-about-values__item-text">Clear expectations and smooth collaboration matter. I like bridging the gap between business and technology and keeping everyone on the same page.</p></li></ul></div></section> <section class="wp-block-sandervancamp-about-chapter alignwide"><div class="wp-block-sandervancamp-about-chapter__inner"><header class="wp-block-sandervancamp-about-chapter__head"><span class="wp-block-sandervancamp-about-chapter__number">03</span><h2 class="wp-block-sandervancamp-about-chapter__title">Product ownership</h2></header><div class="wp-block-sandervancamp-about-chapter__prose"><p>I enjoy the product side of development just as much as the code itself. Leading a team, coming up with ideas, and figuring out how to turn a rough idea into something concrete gives me energy. I like being the person who keeps the overview: what are we building, why does it matter, and what does it need to succeed?</p><p>Much of that work happens in conversation. I regularly hop on calls with vendors, clients, and their suppliers to align expectations, ask the right questions, and make sure everyone is working towards the same goal. Whether it's scoping a new feature, choosing between two technical directions, or untangling a requirement that has grown too big, my job is to find the solution that keeps everyone happy and stays within budget.</p><p>I don't believe in throwing a spec over the wall. Because I write code myself, I can estimate realistically, challenge assumptions early, and make trade-offs that make sense both technically and commercially. That combination lets me bridge business and technology — translating needs into a clear plan and staying involved until it's delivered.</p></div></div></section> <section class="wp-block-sandervancamp-about-tech alignwide"><div class="wp-block-sandervancamp-about-tech__inner"><header class="wp-block-sandervancamp-about-tech__head"><span class="wp-block-sandervancamp-about-tech__number">04</span><h2 class="wp-block-sandervancamp-about-tech__title">Beyond Drupal</h2></header><div class="wp-block-sandervancamp-about-tech__prose"><p>While Drupal is my area of expertise, I also have experience with other technologies such as React, WordPress, and Symfony.</p><p>I am always eager to learn new things and expand my knowledge, which allows me to provide the best possible solutions for my clients. Staying up to date with the latest trends helps me keep sharpening my skills and offer fresh, well-considered ideas.</p></div><dl class="wp-block-sandervancamp-about-tech__groups"><div class="wp-block-sandervancamp-about-tech__group"><dt class="wp-block-sandervancamp-about-tech__group-title">Back end &amp; CMS</dt><dd class="wp-block-sandervancamp-about-tech__group-items"><ul class="wp-block-sandervancamp-about-tech__tags"><li class="wp-block-sandervancamp-about-tech__tag">Drupal</li><li class="wp-block-sandervancamp-about-tech__tag">PHP</li><li class="wp-block-sandervancamp-about-tech__tag">Symfony</li><li class="wp-block-sandervancamp-about-tech__tag">Laravel</li><li class="wp-block-sandervancamp-about-tech__tag">WordPress</li></ul></dd></div><div class="wp-block-sandervancamp-about-tech__group"><dt class="wp-block-sandervancamp-about-tech__group-title">Front end</dt><dd class="wp-block-sandervancamp-about-tech__group-items"><ul class="wp-block-sandervancamp-about-tech__tags"><li class="wp-block-sandervancamp-about-tech__tag">React</li><li class="wp-block-sandervancamp-about-tech__tag">JavaScript</li><li class="wp-block-sandervancamp-about-tech__tag">HTML &amp; CSS</li><li class="wp-block-sandervancamp-about-tech__tag">Bootstrap</li><li class="wp-block-sandervancamp-about-tech__tag">Tailwind</li></ul></dd></div><div class="wp-block-sandervancamp-about-tech__group"><dt class="wp-block-sandervancamp-about-tech__group-title">Data &amp; integrations</dt><dd class="wp-block-sandervancamp-about-tech__group-items"><ul class="wp-block-sandervancamp-about-tech__tags"><li class="wp-block-sandervancamp-about-tech__tag">SQL &amp; databases</li><li class="wp-block-sandervancamp-about-tech__tag">JSON:API</li><li class="wp-block-sandervancamp-about-tech__tag">GraphQL</li><li class="wp-block-sandervancamp-about-tech__tag">PIM &amp; CRM integrations</li><li class="wp-block-sandervancamp-about-tech__tag">Middleware</li></ul></dd></div></dl></div></section> <section class="wp-block-sandervancamp-about-chapter alignwide"><div class="wp-block-sandervancamp-about-chapter__inner"><header class="wp-block-sandervancamp-about-chapter__head"><span class="wp-block-sandervancamp-about-chapter__number">05</span><h2 class="wp-block-sandervancamp-about-chapter__title">Off the clock</h2></header><div class="wp-block-sandervancamp-about-chapter__prose"><p>When I'm not developing websites, you'll find me taking care of my plants, playing guitar, or out somewhere active.</p><p>I mainly listen to rock and metal, and on guitar I stick to acoustic chords — a great way to relax after a long day of coding. To stay focused and energized I work out, cycle, and hike.</p><p>Traveling is one of my favorite ways to step back and see things differently. Japan is my favorite destination — beautiful, peaceful, with amazing nature, and a country that simply feels like it works. My happy place is Chiang Mai in Thailand, where I love going for both work and relaxation; the people there are so nice.</p></div></div></section> <section class="wp-block-sandervancamp-about-chapter alignwide"><div class="wp-block-sandervancamp-about-chapter__inner"><header class="wp-block-sandervancamp-about-chapter__head"><span class="wp-block-sandervancamp-about-chapter__number">06</span><h2 class="wp-block-sandervancamp-about-chapter__title">Currently</h2></header><div class="wp-block-sandervancamp-about-chapter__prose"><p>Right now I'm busy optimizing workflows with AI to reduce costs for my clients. A lot of repetitive work — from content migrations and data clean-up to boilerplate code, code review, and test coverage — can be handled faster and more consistently with the right tooling. The goal isn't to replace craftsmanship, but to spend less time on the repetitive parts and more on the decisions that actually need a developer.</p><p>That's why I keep experimenting with AI coding assistants, agents, and automation in my own projects.</p><p>It fits the way I like to work: pragmatic, hands-on, and always looking for a clean solution that saves time without cutting corners.</p></div></div></section> <section class="wp-block-sandervancamp-cta-minimal alignwide is-surface-light"><div class="wp-block-sandervancamp-cta-minimal__inner"><h2 class="wp-block-sandervancamp-cta-minimal__title">Have a project in mind?</h2><a class="wp-block-sandervancamp-cta-minimal__link" href="/contact"><span class="wp-block-sandervancamp-cta-minimal__link-label">Get in touch</span><span class="wp-block-sandervancamp-cta-minimal__link-arrow" aria-hidden="true">→</span></a></div></section></div></div> </article></div></div></div> </main> <footer class="site-footer" role="contentinfo"><div class="container site-footer__inner"><p class="site-footer__brand"> Sander Van Camp <span>Drupal developer · Product owner · Belgium</span></p><div class="site-footer__aside"><div class="region region--footer"> <nav role="navigation" aria-labelledby="block-sandervancamp-footer-menu-menu" id="block-sandervancamp-footer-menu" class="block block-menu block-menu--footer"><h2 class="visually-hidden block__title" id="block-sandervancamp-footer-menu-menu">Footer</h2><ul class="menu menu--footer"><li class="menu-item"> <a href="https://www.linkedin.com/in/sandervancamp/" rel="me" class="menu__link">LinkedIn</a></li><li class="menu-item"> <a href="https://www.drupal.org/u/sandervancamp" rel="me" class="menu__link">Drupal.org</a></li></ul> </nav></div><p class="site-footer__meta">© 2026</p></div></div> </footer></div></div><script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/4","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"2d22b34fb9026ead4682baff1b8ceeaecafc1f5bcf53c81b8db43c39ac8005ab"}}</script><script src="/sites/default/files/js/js_UtrboFxaCLLLQrk9cHR9R8gy2T-2GOZhOQ-fp1Raw8w.js?language=en&amp;theme=sandervancamp&amp;libraries=eJxLzi9K1U8pKi1IzAlOLSnJzEsv1klGiAEAw90MPg"></script><script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script><script src="/sites/default/files/js/js_lVMKgsDVaQIcdjKFTzCXj2CudFN23q7FC66nFyy5iNc.js?language=en&amp;theme=sandervancamp&amp;libraries=eJwFwYkJACAMBLCFBEeSq5ZSqKf4zW9i9yhFlxXB1mwxBJE22HQ9sKLPTDw3HB_8rTISTA"></script></body></html>
